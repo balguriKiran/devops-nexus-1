@@ -1,0 +1,148 @@
+import { EventItem } from "@/types";
+
+// These are recurring series, not single dated events — most providers
+// don't expose a clean public calendar API, so this list is curated by
+// hand. Click through to each provider's own events page for exact dates.
+// Add or remove entries freely; nothing else in the app depends on order.
+export const events: EventItem[] = [
+  {
+    id: "scaler-events",
+    title: "Scaler Events — DevOps vs SRE vs Platform Engineering, System Design",
+    provider: "Scaler",
+    category: ["DevOps", "Career", "System Design"],
+    cadence: "Multiple live sessions weekly",
+    url: "https://www.scaler.com/events/",
+    description:
+      "Live sessions on DevOps vs SRE vs Platform Engineering, Kubernetes architecture, system design, resume reviews and career guidance.",
+  },
+  {
+    id: "kodekloud-live",
+    title: "KodeKloud Live Sessions & Community",
+    provider: "KodeKloud",
+    category: ["Kubernetes", "AWS", "Terraform", "Docker"],
+    cadence: "Weekly office hours & deep dives",
+    url: "https://kodekloud.com/community/",
+    description:
+      "Kubernetes deep dives, AWS architecture sessions, DevOps office hours, Terraform workshops, Docker internals, career AMAs.",
+  },
+  {
+    id: "cncf-webinars",
+    title: "CNCF Webinars & Community Events",
+    provider: "CNCF",
+    category: ["Kubernetes", "Cloud Native", "GitOps"],
+    cadence: "Weekly webinars, mostly free",
+    url: "https://community.cncf.io/events/",
+    description:
+      "Kubernetes, Prometheus, ArgoCD, Helm, Istio, Cilium, platform engineering, GitOps.",
+  },
+  {
+    id: "aws-events",
+    title: "AWS Events — User Groups, Community Days, Innovate, Summit",
+    provider: "AWS",
+    category: ["AWS", "Cloud"],
+    cadence: "Rolling — regional & online",
+    url: "https://aws.amazon.com/events/",
+    description:
+      "AWS User Groups, Community Days, Builders Online Series, Innovate and Summit events, often with production-grade architecture talks.",
+  },
+  {
+    id: "aws-usergroup-hyderabad",
+    title: "AWS User Group Hyderabad",
+    provider: "AWS / Meetup",
+    category: ["AWS", "Community"],
+    cadence: "Local meetups",
+    url: "https://www.meetup.com/find/?keywords=AWS%20Hyderabad",
+    description: "Local AWS community meetups and talks in Hyderabad.",
+  },
+  {
+    id: "google-cloud-tech-talks",
+    title: "Google Cloud Tech Talks",
+    provider: "Google Cloud",
+    category: ["GCP", "Kubernetes", "SRE"],
+    cadence: "Monthly series",
+    url: "https://cloud.google.com/events",
+    description: "GKE, platform engineering, SRE, cloud security, AI infrastructure.",
+  },
+  {
+    id: "azure-events",
+    title: "Microsoft Azure Events",
+    provider: "Microsoft",
+    category: ["Azure", "CI/CD", "DevOps"],
+    cadence: "Rolling schedule",
+    url: "https://azure.microsoft.com/en-us/community/events/",
+    description:
+      "CI/CD, containers, Terraform, DevOps pipelines, identity, monitoring — concepts transfer well even if you're AWS-focused.",
+  },
+  {
+    id: "hashicorp-events",
+    title: "HashiCorp Events",
+    provider: "HashiCorp",
+    category: ["Terraform", "Vault", "Nomad"],
+    cadence: "Rolling webinars",
+    url: "https://www.hashicorp.com/en/events",
+    description: "Terraform best practices, modules, remote state, Vault, Nomad, production infrastructure.",
+  },
+  {
+    id: "docker-live",
+    title: "Docker Live Sessions",
+    provider: "Docker",
+    category: ["Docker", "Containers"],
+    cadence: "Rolling schedule",
+    url: "https://www.docker.com/events/",
+    description: "Docker internals, BuildKit, multi-stage builds, image optimization, security scanning.",
+  },
+  {
+    id: "redhat-events",
+    title: "Red Hat Events",
+    provider: "Red Hat",
+    category: ["Linux", "Ansible", "OpenShift"],
+    cadence: "Rolling schedule",
+    url: "https://www.redhat.com/en/events",
+    description: "Linux, Ansible, OpenShift, automation, enterprise Kubernetes.",
+  },
+  {
+    id: "github-events",
+    title: "GitHub Events",
+    provider: "GitHub",
+    category: ["CI/CD", "GitHub Actions"],
+    cadence: "Rolling schedule",
+    url: "https://github.com/events",
+    description: "GitHub Actions, Copilot, CI/CD, security, developer productivity.",
+  },
+  {
+    id: "kubecon",
+    title: "KubeCon + CloudNativeCon",
+    provider: "CNCF",
+    category: ["Kubernetes", "Cloud Native"],
+    cadence: "Flagship conference, 2–3x/year — recordings free",
+    url: "https://www.cncf.io/kubecon-cloudnativecon-events/",
+    description: "Talks from engineers running cloud-native systems at massive scale. Recordings published free on YouTube.",
+  },
+  {
+    id: "aws-reinvent",
+    title: "AWS re:Invent",
+    provider: "AWS",
+    category: ["AWS", "Cloud"],
+    cadence: "Annual, late November",
+    url: "https://reinvent.awsevents.com/",
+    description: "AWS's flagship conference. Session recordings are published free afterward.",
+  },
+  {
+    id: "devopsdays",
+    title: "DevOpsDays (global chapters, incl. India)",
+    provider: "DevOpsDays",
+    category: ["DevOps", "Culture"],
+    cadence: "Regional chapters year-round",
+    url: "https://devopsdays.org/",
+    description: "Community-run DevOps conferences with local chapters worldwide.",
+  },
+  {
+    id: "meetup-devops-hyderabad",
+    title: "Meetup — Kubernetes / DevOps / Cloud Native Hyderabad",
+    provider: "Meetup",
+    category: ["Community", "Kubernetes", "DevOps"],
+    cadence: "Search your city",
+    url: "https://www.meetup.com/find/?keywords=DevOps%20Hyderabad",
+    description: "Search Kubernetes/AWS/CNCF/DevOps meetup groups — many host free online sessions, not just in-person.",
+  },
+];
