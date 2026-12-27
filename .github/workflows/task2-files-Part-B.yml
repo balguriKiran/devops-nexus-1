@@ -1,0 +1,37 @@
+name: Task 2 Part-B using artifact
+
+on:
+  workflow_dispatch:
+
+jobs:
+  make-file:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: redirecting to note.txt
+        run: echo "hello" > note.txt
+
+      - name: print file
+        run: |
+          ls -l
+          cat note.txt
+
+      - name: uploading artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: note
+          path: note.txt
+
+  read-file:
+    needs: make-file
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: downloading artifact
+        uses: actions/download-artifact@v8
+        with:
+          name: note
+
+      - name: Read note.txt
+        run: cat note.txt
+  
