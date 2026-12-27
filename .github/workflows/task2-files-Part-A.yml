@@ -1,0 +1,25 @@
+name: task2-files.yml
+
+on:
+  workflow_dispatch:
+
+jobs:
+  make-file:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: redirecting to notes
+        run: echo "hello" > note.txt
+
+      - name: print notes
+        run: |
+          ls -l
+          cat note.txt
+
+  read-file:
+    runs-on: ubuntu-latest
+    needs: make-file
+
+    steps:
+      - name: print notes from previous job
+        run: cat notes.txt
