@@ -1,4 +1,4 @@
-name: task2-files.yml
+name: task2-files-Part-A.yml
 
 on:
   workflow_dispatch:
